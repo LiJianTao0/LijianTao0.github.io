@@ -12,7 +12,7 @@
     {
       "id": "02",
       "name": "小红书",
-      "url": "https://www.xiaohongshu.com/user/profile/你的小红书号",
+      "url": "#",
       "hue": 0.12,
       "breatheCycle": 5.5,
       "rotSpeed": -0.1
