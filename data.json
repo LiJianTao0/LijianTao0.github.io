@@ -3,8 +3,8 @@
   "projects": [
     {
       "id": "01",
-      "name": "抖音",
-      "url": "https://www.douyin.com/user/你的抖音号",
+      "name": "看板",
+      "url": "https://bright-praline-9d6a01.netlify.app/",
       "hue": 0.08,
       "breatheCycle": 4.5,
       "rotSpeed": 0.08
