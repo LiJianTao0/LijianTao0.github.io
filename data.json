@@ -35,8 +35,8 @@
     },
     {
       "id": "05",
-      "name": "待使用",
-      "url": "#",
+      "name": "GitHub 个人主页",
+      "url": "https://github.com/LiJianTao0",
       "hue": 0.10,
       "breatheCycle": 4.2,
       "rotSpeed": 0.09
