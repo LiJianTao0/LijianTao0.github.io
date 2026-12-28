@@ -91,8 +91,8 @@
     },
     {
       "id": "12",
-      "name": "待使用",
-      "url": "#",
+      "name": "作品集展示",
+      "url": "https://lijiantao0.github.io/portfolio-showcase/",
       "hue": 0.09,
       "breatheCycle": 5.3,
       "rotSpeed": -0.12
@@ -164,7 +164,7 @@
   ],
   "specialProject": {
     "name": "",
-    "url": "https://lijiantao0.github.io/my-website/",
+    "url": "#",
     "hue": 0.12,
     "breatheCycle": 5.5,
     "rotSpeed": 0.15
