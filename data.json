@@ -75,7 +75,7 @@
     },
     {
       "id": "10",
-      "name": "本地图库管理",
+      "name": "本地图库管理器",
       "url": "https://lijiantao0.github.io/keepsake/",
       "hue": 0.07,
       "breatheCycle": 4.6,
@@ -83,8 +83,8 @@
     },
     {
       "id": "11",
-      "name": "待使用",
-      "url": "#",
+      "name": "文件夹加密器",
+      "url": "https://github.com/LiJianTao0/folder-encryptor",
       "hue": 0.13,
       "breatheCycle": 5.1,
       "rotSpeed": 0.06
