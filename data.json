@@ -75,8 +75,8 @@
     },
     {
       "id": "10",
-      "name": "待使用",
-      "url": "#",
+      "name": "本地图库管理",
+      "url": "https://lijiantao0.github.io/keepsake/",
       "hue": 0.07,
       "breatheCycle": 4.6,
       "rotSpeed": -0.08
